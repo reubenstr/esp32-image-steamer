@@ -10,7 +10,9 @@ The code was originaly developed for a Raspberry Pi Zero 2 to stream images over
 
 Sending scaled down images, 240x240 at quality=80, yields about 20FPS, while 320x320 at quality=95 yeilds about 10FPS.
 
-This project is archived for future reference.
+## Hardware
+
+The target LCD is a Waveshare ESP32-S3-LCD-2.8C that uses a ST7701 LCD driver. No other LCDs or MCUs were tested.
 
 ## Install Firmware
 
